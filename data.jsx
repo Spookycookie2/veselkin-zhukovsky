@@ -243,8 +243,8 @@ const FAQ = [
 ];
 
 const HOURLY = {
-  weekday: 3000,
-  weekend: 3500,
+  weekday: 3500,
+  weekend: 4000,
   note: 'пн–пт до 16:00 — будни; пт с 16:00, сб, вс — выходные',
 };
 
